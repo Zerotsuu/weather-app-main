@@ -1,0 +1,46 @@
+@import 'tailwindcss';
+/* @import url("./base.css"); */
+
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('./fonts/Bricolage_Grotesque/BricolageGrotesque-VariableFont_opsz\,wdth\,wght.ttf')
+    format('truetype-variations');
+}
+
+@font-face {
+  font-family: 'DM Sans Italic';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('./fonts/DM_Sans/DMSans-Italic-VariableFont_opsz\,wght.ttf')
+    format('truetype-variations');
+}
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('./fonts/DM_Sans/DMSans-VariableFont_opsz\,wght.ttf') format('truetype-variations');
+}
+
+@theme {
+  --font-bricolage: 'Bricolage Grotesque', sans-serif;
+  --font-dm-sans-italic: 'DM Sans Italic', sans-serif;
+  --font-dm-sans: 'DM Sans', sans-serif;
+
+  --color-neutral-0: #ffffff;
+  --color-neutral-200: #d4d3d9;
+  --color-neutral-300: #acacb7;
+  --color-neutral-600: #3c3b5e;
+  --color-neutral-700: #302f4a;
+  --color-neutral-800: #262540;
+  --color-neutral-900: #02012c;
+
+  --color-orange-500: #ff820a;
+
+  --color-blue-500: #4658D9;
+  --color-blue-700: #2B1B9C;
+}
